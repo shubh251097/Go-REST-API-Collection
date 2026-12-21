@@ -1,5 +1,4 @@
 # Go-REST-API-Collection
-# Go REST API – Postman API Testing Project
 
 ## Project Overview
 
@@ -127,9 +126,3 @@ Go-REST-API/
 │
 └── README.md
 ```
-
-## Author
-
-**Software Testing / QA Engineer**
-
-This project is part of my hands-on learning and practice in REST API testing using Postman.
