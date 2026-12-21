@@ -1,0 +1,174 @@
+{
+  "info": {
+    "_postman_id": "e9ed8c91-5929-4c72-a9bc-a5a84189cbb5",
+    "name": "Go REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "31785178",
+    "_collection_link": "https://go.postman.co/collection/31785178-e9ed8c91-5929-4c72-a9bc-a5a84189cbb5?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET Users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://gorest.co.in/public/v3/users?page[size]=60",
+          "protocol": "https",
+          "host": [
+            "gorest",
+            "co",
+            "in"
+          ],
+          "path": [
+            "public",
+            "v3",
+            "users"
+          ],
+          "query": [
+            {
+              "key": "page[size]",
+              "value": "60"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Single User",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://gorest.co.in/public/v3/users/019d00aa-b240-7d95-8cc2-479f04f365d7",
+          "protocol": "https",
+          "host": [
+            "gorest",
+            "co",
+            "in"
+          ],
+          "path": [
+            "public",
+            "v3",
+            "users",
+            "019d00aa-b240-7d95-8cc2-479f04f365d7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST Users",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer YOUR_TOKEN"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Aarav Sharma\",\r\n    \"email\": \"aarav.sharma@example.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://gorest.co.in/public/v3/users",
+          "protocol": "https",
+          "host": [
+            "gorest",
+            "co",
+            "in"
+          ],
+          "path": [
+            "public",
+            "v3",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://gorest.co.in/public/v3/users\" \\\n  -H \"Authorization: Bearer YOUR_TOKEN\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"name\":\"Aarav Sharma\",\"email\":\"aarav.sharma@example.com\"}'"
+      },
+      "response": []
+    },
+    {
+      "name": "PATCH Users",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer YOUR_TOKEN"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Aarav Sharma\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://gorest.co.in/public/v3/users/0190a8e4-0000-7000-8000-000000000001",
+          "protocol": "https",
+          "host": [
+            "gorest",
+            "co",
+            "in"
+          ],
+          "path": [
+            "public",
+            "v3",
+            "users",
+            "0190a8e4-0000-7000-8000-000000000001"
+          ]
+        },
+        "description": "Generated from cURL: curl -X PATCH \"[https://gorest.co.in/public/v3/users/0190a8e4-0000-7000-8000-000000000001](https://gorest.co.in/public/v3/users/0190a8e4-0000-7000-8000-000000000001)\"  \n\\-H \"Authorization: Bearer YOUR_TOKEN\"  \n\\-H \"Content-Type: application/json\"  \n\\-d '{\"name\":\"Aarav Sharma\"}'"
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE Users",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer YOUR_TOKEN"
+          }
+        ],
+        "url": {
+          "raw": "https://gorest.co.in/public/v3/users/0190a8e4-0000-7000-8000-000000000001",
+          "protocol": "https",
+          "host": [
+            "gorest",
+            "co",
+            "in"
+          ],
+          "path": [
+            "public",
+            "v3",
+            "users",
+            "0190a8e4-0000-7000-8000-000000000001"
+          ]
+        },
+        "description": "Generated from cURL: curl -X DELETE \"https://gorest.co.in/public/v3/users/0190a8e4-0000-7000-8000-000000000001\" \\\n  -H \"Authorization: Bearer YOUR_TOKEN\""
+      },
+      "response": []
+    }
+  ]
+}
